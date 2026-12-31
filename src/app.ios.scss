@@ -1,0 +1,7 @@
+// Import common styles
+@import 'app-common';
+
+// Place any CSS rules you want to apply only on iOS here
+.contenido { padding: 20; }
+.titulo { color: #075e74; font-size: 20; font-weight: bold; }
+.tarjeta { background-color: #e8f7f5; padding: 16; margin: 8 0; }

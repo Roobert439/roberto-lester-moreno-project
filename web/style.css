@@ -1,0 +1,5 @@
+body { margin: 0; font: 16px Arial, sans-serif; color: #18314d; background: #f3f7fb; }
+header { background: #155da0; color: white; padding: 20px; }
+main { max-width: 720px; margin: auto; padding: 24px; }
+article { background: white; border-radius: 8px; margin: 16px 0; padding: 16px; }
+h2 { font-size: 20px; }

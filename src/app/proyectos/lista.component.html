@@ -1,0 +1,14 @@
+<ActionBar title="Proyectos STEAM">
+  <NavigationButton text="Menú" (tap)="abrirMenu()"></NavigationButton>
+</ActionBar>
+<ScrollView>
+  <StackLayout class="contenido">
+    <Image *ngIf="esAndroid" src="res://ic_steam" width="64" height="64" horizontalAlignment="left"></Image>
+    <Label [text]="mensaje" class="titulo" textWrap="true"></Label>
+    <StackLayout *ngFor="let proyecto of proyectos" class="tarjeta">
+      <Label [text]="proyecto.nombre" class="titulo" textWrap="true"></Label>
+      <Label [text]="proyecto.descripcion" textWrap="true"></Label>
+    </StackLayout>
+    <Button text="Acerca de este proyecto" [nsRouterLink]="['/proyectos/acerca']"></Button>
+  </StackLayout>
+</ScrollView>
