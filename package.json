@@ -18,7 +18,8 @@
     "@valor/nativescript-websockets": "^2.0.4",
     "nativescript-ui-sidedrawer": "~15.2.0",
     "rxjs": "~7.8.0",
-    "zone.js": "~0.16.0"
+    "zone.js": "~0.16.0",
+    "@nativescript-community/ui-pulltorefresh": "2.5.3"
   },
   "devDependencies": {
     "@angular/build": "~22.0.0",
