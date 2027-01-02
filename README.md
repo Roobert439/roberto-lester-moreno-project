@@ -1,6 +1,6 @@
 # Roberto Lester Moreno Project
 
-Primera tarea del curso **Desarrollo de Aplicaciones Mobile Multiplataforma con Nativescript, Angular y Redux**.
+Segunda tarea del curso **Desarrollo de Aplicaciones Mobile Multiplataforma con Nativescript, Angular y Redux**.
 
 Aplicación sencilla que presenta proyectos STEAM. Incluye una versión móvil desarrollada con NativeScript y Angular, basada en la plantilla de navegación lateral, y una versión web que comparte los datos de los proyectos.
 
