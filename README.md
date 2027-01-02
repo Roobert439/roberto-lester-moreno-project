@@ -1,4 +1,4 @@
-# Roberto Lester Moreno Project
+# Roberto Lester Moreno Project 2
 
 Segunda tarea del curso **Desarrollo de Aplicaciones Mobile Multiplataforma con Nativescript, Angular y Redux**.
 
