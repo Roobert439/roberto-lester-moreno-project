@@ -5,7 +5,7 @@
   <Label row="0" text="Bienvenido a mis proyectos STEAM" class="titulo" textWrap="true"></Label>
   <TextField row="1" hint="Busca un proyecto o categoría" [(ngModel)]="busqueda" name="busqueda" nombreValido #campo="ngModel"></TextField>
   <Label row="2" *ngIf="campo.invalid" text="Escribe al menos 3 caracteres o deja el campo vacío." textWrap="true"></Label>
-  <PullToRefresh row="3" (refresh)="actualizar($event)">
+  <PullToRefresh row="3" (refresh)="actualizar($any($event))">
     <ListView [items]="resultados">
       <ng-template let-proyecto="item">
         <FlexboxLayout flexDirection="row" alignItems="center" class="tarjeta">
@@ -15,10 +15,11 @@
             <Label [text]="proyecto.categoria" textWrap="true"></Label>
           </StackLayout>
           <Button text="Categoría" (tap)="cambiarCategoria(proyecto)"></Button>
-          <Button [text]="proyecto.favorito ? '★' : '☆'" (longPress)="favorito(proyecto, $event)"></Button>
+          <Button [text]="proyecto.favorito ? '★' : '☆'" (longPress)="favorito(proyecto, $any($event))"></Button>
         </FlexboxLayout>
       </ng-template>
     </ListView>
   </PullToRefresh>
   <Label row="4" text="Desliza hacia abajo para agregar una idea. Mantén presionada la estrella para marcar un favorito." textWrap="true"></Label>
 </GridLayout>
+
