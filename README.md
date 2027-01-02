@@ -12,4 +12,4 @@ npm run web
 npx ns run android
 ```
 
-Para ejecutar la aplicación móvil se necesita configurar el entorno de desarrollo de Android. La versión web se compiló correctamente; las versiones móviles aún no se han probado en dispositivos o emuladores.
+Para ejecutar la aplicación móvil se necesita configurar el entorno de desarrollo de Android.
